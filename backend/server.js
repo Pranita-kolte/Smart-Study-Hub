@@ -1,4 +1,6 @@
-require("dotenv").config();
+require('dotenv').config();
+
+console.log("JWT_SECRET:", process.env.JWT_SECRET);  
 process.env.OPENAI_API_KEY
 
 const express = require("express");
